@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cool Air | Air Conditioning Repair, Installation &amp; Maintenance</title>
+<meta name="description" content="Cool Air keeps your home and business comfortable: AC repair, new system installation, tune-ups and heating service.">
+<style>
+  :root{--ink:#0d2238;--muted:#4c6178;--sky:#e8f4fd;--blue:#0a74da;--blue-d:#075bb0;--ice:#bfe3ff;--warm:#ff7a3d;--r:14px}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);line-height:1.55;background:#fff}
+  a{color:inherit}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+  header{position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid #e5edf5;z-index:5}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.3rem;text-decoration:none}
+  .logo svg{width:34px;height:34px}
+  .nav nav a{margin-left:22px;text-decoration:none;color:var(--muted);font-weight:500}
+  .nav nav a:hover{color:var(--blue)}
+  .btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:999px;border:0}
+  .btn:hover{background:var(--blue-d)}
+  .btn.ghost{background:#fff;color:var(--blue);border:2px solid var(--blue)}
+  .hero{background:linear-gradient(160deg,var(--sky) 0%,#fff 70%);padding:84px 0 70px}
+  .hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+  .tag{display:inline-block;background:var(--ice);color:var(--blue-d);font-weight:700;font-size:.85rem;padding:5px 12px;border-radius:999px;letter-spacing:.02em}
+  h1{font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.08;margin:16px 0}
+  .hero p{font-size:1.15rem;color:var(--muted);max-width:34em}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+  .badge{background:#fff;border-radius:22px;padding:30px;box-shadow:0 18px 50px rgba(10,116,218,.15);text-align:center}
+  .badge svg{width:150px;height:150px}
+  .badge strong{display:block;font-size:1.2rem;margin-top:10px}
+  .badge span{color:var(--muted)}
+  section{padding:70px 0}
+  h2{font-size:2rem;margin:0 0 10px}
+  .lead{color:var(--muted);margin:0 0 34px;max-width:40em}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+  .card{border:1px solid #e3ebf3;border-radius:var(--r);padding:26px;background:#fff}
+  .card .ic{width:46px;height:46px;border-radius:12px;background:var(--sky);display:grid;place-items:center;font-size:1.4rem;margin-bottom:14px}
+  .card h3{margin:0 0 6px;font-size:1.15rem}
+  .card p{margin:0;color:var(--muted)}
+  .alt{background:var(--sky)}
+  .why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+  .why div{background:#fff;border-radius:var(--r);padding:22px}
+  .why b{display:block;margin-bottom:4px}
+  .why span{color:var(--muted)}
+  .steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+  .steps div{position:relative;padding:22px 22px 22px 70px;border-radius:var(--r);border:1px solid #e3ebf3}
+  .steps div::before{counter-increment:s;content:counter(s);position:absolute;left:20px;top:20px;width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;display:grid;place-items:center}
+  .contact{background:var(--ink);color:#fff;border-radius:22px;padding:46px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+  .contact p{color:#b9cbe0}
+  .contact .btn{background:var(--warm)}
+  .contact .btn:hover{background:#e8622a}
+  .contact ul{list-style:none;padding:0;margin:0;color:#d6e3f1}
+  .contact li{margin:8px 0}
+  footer{padding:30px 0;color:var(--muted);font-size:.9rem;text-align:center}
+  @media (max-width:800px){
+    .hero .wrap,.contact{grid-template-columns:1fr}
+    .nav nav a:not(.btn){display:none}
+    .badge{display:none}
+  }
+</style>
+</head>
+<body>
+
+<!--
+  EDIT ME: replace the placeholders below before sharing the site.
+  [PHONE]        your business phone, e.g. (555) 123-4567  (also update the tel: links)
+  [SERVICE AREA] the city / county you serve
+  [HOURS]        your hours
+  [LICENSE #]    your contractor license number, if your state requires showing it
+-->
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#0a74da"/><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M24 9v30M11 16.5l26 15M11 31.5l26-15"/><path d="M20 11l4 4 4-4M20 37l4-4 4 4" fill="none"/></g></svg>
+      Cool Air
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#why">Why Cool Air</a>
+      <a href="#how">How it works</a>
+      <a class="btn" href="#contact">Get service</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="tag">Heating &amp; Air Conditioning · [SERVICE AREA]</span>
+      <h1>Stay cool. We'll handle the rest.</h1>
+      <p>AC not keeping up? Cool Air repairs, installs and maintains air conditioning for homes and businesses, with honest pricing and a real person who shows up on time.</p>
+      <div class="cta">
+        <a class="btn" href="tel:[PHONE]">Call [PHONE]</a>
+        <a class="btn ghost" href="#services">See our services</a>
+      </div>
+    </div>
+    <div class="badge">
+      <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#e8f4fd"/><rect x="22" y="38" width="76" height="34" rx="8" fill="#0a74da"/><rect x="30" y="58" width="60" height="5" rx="2.5" fill="#bfe3ff"/><circle cx="84" cy="47" r="3" fill="#9ff0b4"/><g stroke="#0a74da" stroke-width="4" stroke-linecap="round" fill="none"><path d="M40 82c0 6-5 6-5 12M60 82c0 6-5 6-5 12M80 82c0 6-5 6-5 12"/></g></svg>
+      <strong>Fast, honest AC service</strong>
+      <span>Repair · Install · Maintain</span>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <p class="lead">From a quick fix to a whole new system, we keep you comfortable all year.</p>
+    <div class="grid">
+      <div class="card"><div class="ic">🔧</div><h3>AC Repair</h3><p>Warm air, strange noises, leaks or a unit that won't turn on. We find the problem and fix it right.</p></div>
+      <div class="card"><div class="ic">❄️</div><h3>New Installation</h3><p>Energy-efficient systems sized for your space, installed cleanly, with a clear quote up front.</p></div>
+      <div class="card"><div class="ic">🧰</div><h3>Tune-Ups &amp; Maintenance</h3><p>Seasonal check-ups that catch small issues early, lower your energy bill and extend your unit's life.</p></div>
+      <div class="card"><div class="ic">🔥</div><h3>Heating</h3><p>Furnace and heat pump service so you're just as comfortable when the weather turns cold.</p></div>
+      <div class="card"><div class="ic">🌬️</div><h3>Indoor Air Quality</h3><p>Filters, duct cleaning and thermostat upgrades for cleaner air and better control.</p></div>
+      <div class="card"><div class="ic">🏢</div><h3>Commercial</h3><p>Service for offices, shops and restaurants, scheduled around your business hours.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="alt">
+  <div class="wrap">
+    <h2>Why Cool Air</h2>
+    <p class="lead">Simple promises we keep on every job.</p>
+    <div class="why">
+      <div><b>Upfront pricing</b><span>You approve the price before we start. No surprises on the bill.</span></div>
+      <div><b>On-time arrivals</b><span>We give you a window and show up in it, and we call if anything changes.</span></div>
+      <div><b>Licensed &amp; insured</b><span>Trained technicians. [LICENSE #]</span></div>
+      <div><b>Clean work</b><span>Shoe covers on, mess cleaned up, and an explanation of what we did.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="lead">Getting your AC fixed should be easy.</p>
+    <div class="steps">
+      <div><b>Call or text</b><br><span style="color:var(--muted)">Tell us what's going on and pick a time that works.</span></div>
+      <div><b>We diagnose</b><br><span style="color:var(--muted)">A technician checks the system and explains the options and price.</span></div>
+      <div><b>You're cool again</b><br><span style="color:var(--muted)">We do the work you approved and test everything before we leave.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <h2>Ready for cool air?</h2>
+        <p>Call or text to book a repair, a tune-up or a free installation estimate.</p>
+        <a class="btn" href="tel:[PHONE]">Call [PHONE]</a>
+      </div>
+      <ul>
+        <li>📍 Serving [SERVICE AREA]</li>
+        <li>🕒 [HOURS]</li>
+        <li>📞 [PHONE]</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© <span id="y"></span> Cool Air · Heating &amp; Air Conditioning</div>
+</footer>
+<script>document.getElementById("y").textContent=new Date().getFullYear()</script>
+</body>
+</html>
